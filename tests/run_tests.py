@@ -1,4 +1,4 @@
-"""Run the test suite with a concise line for every test case."""
+"""Run the tests suite with a concise line for every test case."""
 
 from pathlib import Path
 import unittest
