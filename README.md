@@ -67,4 +67,5 @@ python tests/run_tests.py
 
 ## Contributors
 
-- Vladislav Zubkov — автор проекта.
+- Danil — автор проекта
+- Vladislav — соавтор проекта.
