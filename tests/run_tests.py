@@ -1,0 +1,15 @@
+"""Run the test suite with a concise line for every test case."""
+
+from pathlib import Path
+import unittest
+
+
+def main() -> int:
+    test_dir = Path(__file__).resolve().parent
+    suite = unittest.defaultTestLoader.discover(str(test_dir), pattern="test_*.py")
+    result = unittest.TextTestRunner(verbosity=2).run(suite)
+    return 0 if result.wasSuccessful() else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
